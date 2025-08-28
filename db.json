@@ -1,0 +1,44 @@
+{
+  "materias": [
+    {
+      "id": 205,
+      "nome": "Química Orgânica",
+      "professor": "Profa. Ana Mendes",
+      "area_conhecimento": "Ciências da Natureza",
+      "carga_horaria_semanal": 5,
+      "ementa": "Estudo das estruturas, propriedades e reações de compostos baseados em carbono, com foco em hidrocarbonetos e funções orgânicas."
+    },
+    {
+      "id": 310,
+      "nome": "Física Mecânica",
+      "professor": "Prof. Carlos Silva",
+      "area_conhecimento": "Ciências da Natureza",
+      "carga_horaria_semanal": 4,
+      "ementa": "Movimento retilíneo, vetores, leis de Newton, trabalho e energia."
+    },
+    {
+      "id": 412,
+      "nome": "História do Brasil",
+      "professor": "Profa. Maria Oliveira",
+      "area_conhecimento": "Ciências Humanas",
+      "carga_horaria_semanal": 3,
+      "ementa": "Estudo do Brasil colonial, imperial e republicano, com foco nos principais eventos históricos e sociais."
+    },
+    {
+      "id": 518,
+      "nome": "Matemática Discreta",
+      "professor": "Prof. João Ferreira",
+      "area_conhecimento": "Matemática",
+      "carga_horaria_semanal": 4,
+      "ementa": "Introdução à lógica matemática, conjuntos, relações, funções, grafos e combinatória."
+    },
+    {
+      "id": 620,
+      "nome": "Inglês Técnico",
+      "professor": "Profa. Luiza Martins",
+      "area_conhecimento": "Linguagens",
+      "carga_horaria_semanal": 2,
+      "ementa": "Leitura e interpretação de textos técnicos em inglês, com ênfase em vocabulário científico e tecnológico."
+    }
+  ]
+}
